@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "solidify_b"
+version = "1.0.0"
+name = "SolidifyB"
+tagline = "Solidify modifier with 2D Curve rim profile shaping"
+maintainer = "Baoz"
+type = "add-on"
+
+tags = ["Modeling", "Mesh", "Geometry Nodes"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
